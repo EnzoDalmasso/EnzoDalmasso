@@ -24,6 +24,8 @@ Soy desarrollador backend con foco en **C# y ASP.NET Core**. Construyo sistemas 
 
 Me formé como **Técnico en Diseño y Programación de Videojuegos (UNL)**, por eso también me muevo con Unity y C++. Hoy me interesa seguir creciendo en backend y ciberseguridad.
 
+**English:** I'm a backend developer focused on **C# and ASP.NET Core**. Through **InfinityCode**, my software and game development business, I build management, booking and inventory systems and websites for small businesses. I trained as a **Video Game Design and Programming Technician (UNL)**, so I also work with Unity and C++. I want to keep growing in backend development and cybersecurity.
+
 <br/>
 
 ## 🛠️ Stack
@@ -84,11 +86,15 @@ Me formé como **Técnico en Diseño y Programación de Videojuegos (UNL)**, por
 
 Estudio de desarrollo de software y videojuegos. Trabajamos con negocios que necesitan dejar el Excel y el cuaderno: sistemas de stock, turnos, gestión interna y páginas web a medida.
 
+*Software and game development studio. We work with businesses that want to leave spreadsheets and paper notebooks behind: inventory, booking and internal management systems, and custom websites.*
+
 <br/>
 
 <div align="center">
 
 **¿Tenés un proyecto o una oportunidad? Escribime por [LinkedIn](https://www.linkedin.com/in/enzo-dalmasso-804a78237).**
+
+**Have a project or an opportunity? Reach me on [LinkedIn](https://www.linkedin.com/in/enzo-dalmasso-804a78237).**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:06B6D4,100:7C3AED&section=footer" width="100%" alt=""/>
 
